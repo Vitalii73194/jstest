@@ -10,7 +10,7 @@ A simple task manager built with HTML, CSS, JavaScript, and the Supabase REST AP
 
 ## Work arrangement
 
-This project was completed individually because I did not have a project partner. [vistula-team-project-73194](https://github.com/vistula-team-project-73194).
+This project was completed individually because I did not have a project partner. [vistula-team-project-73194](https://github.com/vistula-team-project-73194/vistula-task-manager).
 
 ## Contribution pull requests
 
